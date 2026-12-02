@@ -39,27 +39,26 @@ The interactive Streamlit application provides an overview of household energy p
 
 ### Dashboard Screenshots
 
-**01. Energy Dashboard**
 
 ![OFFGRID Dashboard 1](screenshots/streamlit/Screenshot%202026-12-02%20182504.png)
 
-**02. Energy Analytics**
+
 
 ![OFFGRID Dashboard 2](screenshots/streamlit/Screenshot%202026-12-02%20182532.png)
 
-**03. Consumption Analysis**
+
 
 ![OFFGRID Dashboard 3](screenshots/streamlit/Screenshot%202026-12-02%20182606.png)
 
-**04. Solar Performance**
+
 
 ![OFFGRID Dashboard 4](screenshots/streamlit/Screenshot%202026-12-02%20182625.png)
 
-**05. Grid & Energy Analysis**
+
 
 ![OFFGRID Dashboard 5](screenshots/streamlit/Screenshot%202026-12-02%20182637.png)
 
-**06. Financial & Performance Insights**
+
 
 ![OFFGRID Dashboard 6](screenshots/streamlit/Screenshot%202026-12-02%20182656.png)
 

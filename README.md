@@ -33,23 +33,67 @@ OFFGRID combines software development, data processing, database management, and
 | Pytest | Automated testing |
 | Git & GitHub | Version control |
 
+## Streamlit Dashboard
+
+The interactive Streamlit application provides an overview of household energy performance, consumption patterns, solar generation, grid dependency, and electricity costs.
+
+### Dashboard Screenshots
+
+**01. Energy Dashboard**
+
+![OFFGRID Dashboard 1](screenshots/streamlit/Screenshot%202026-12-02%20182504.png)
+
+**02. Energy Analytics**
+
+![OFFGRID Dashboard 2](screenshots/streamlit/Screenshot%202026-12-02%20182532.png)
+
+**03. Consumption Analysis**
+
+![OFFGRID Dashboard 3](screenshots/streamlit/Screenshot%202026-12-02%20182606.png)
+
+**04. Solar Performance**
+
+![OFFGRID Dashboard 4](screenshots/streamlit/Screenshot%202026-12-02%20182625.png)
+
+**05. Grid & Energy Analysis**
+
+![OFFGRID Dashboard 5](screenshots/streamlit/Screenshot%202026-12-02%20182637.png)
+
+**06. Financial & Performance Insights**
+
+![OFFGRID Dashboard 6](screenshots/streamlit/Screenshot%202026-12-02%20182656.png)
+
 ## Project Structure
 
 ```text
 OFFGRID/
+│
 ├── data/
 │   └── energy_data.csv
+│
 ├── database/
+│
+├── screenshots/
+│   └── streamlit/
+│       ├── Screenshot 2026-12-02 182504.png
+│       ├── Screenshot 2026-12-02 182532.png
+│       ├── Screenshot 2026-12-02 182606.png
+│       ├── Screenshot 2026-12-02 182625.png
+│       ├── Screenshot 2026-12-02 182637.png
+│       └── Screenshot 2026-12-02 182656.png
+│
 ├── src/
 │   ├── analytics.py
 │   ├── data_cleaning.py
 │   ├── data_import.py
 │   ├── database.py
 │   └── reports.py
+│
 ├── tests/
 │   ├── test_analytics.py
 │   ├── test_data_cleaning.py
 │   └── test_database.py
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
@@ -60,6 +104,10 @@ OFFGRID/
 
 ### 1. Clone the Repository
 
+<<<<<<< HEAD
+=======
+```bash
+>>>>>>> 0f5986e (Add Streamlit dashboard screenshots to README)
 git clone https://github.com/Thando-Khoza/OFFGRID.git
 cd OFFGRID
 
@@ -69,13 +117,21 @@ cd OFFGRID
 python -m venv .venv
 ```
 
-### 3. Install Dependencies
+### 3. Activate the Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Application
+### 5. Run the Application
 
 ```bash
 streamlit run app.py
@@ -85,23 +141,31 @@ The dashboard will open in your default web browser.
 
 ## Running Automated Tests
 
+Run the test suite using:
+
 ```bash
 python -m pytest -v
 ```
 
-The test suite covers data cleaning, energy analytics, and database operations.
+The tests cover data cleaning, energy analytics, and database operations.
 
 ## Data Source
 
 OFFGRID uses a structured CSV dataset containing simulated household energy records.
 
-The dataset includes electricity consumption, solar generation, grid imports and exports, battery charging and discharging, and electricity tariffs.
+The dataset includes:
+
+- Electricity consumption
+- Solar generation
+- Grid imports and exports
+- Battery charging and discharging
+- Electricity tariffs
 
 The current implementation does not connect to physical energy meters, solar inverters, or battery hardware.
 
 ## Project Objectives
 
-OFFGRID demonstrates practical skills in:
+OFFGRID demonstrates practical capabilities in:
 
 - Python application development
 - Data cleaning and transformation
